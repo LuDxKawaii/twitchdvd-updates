@@ -109,7 +109,7 @@ Viewers use the following commands in Twitch chat to play.
   aggressively hunt down the target player's logo. 
   (Example: !target @ludxkawaii)
 
-!end
+!dvdend
 - STREAMER ONLY. This command ends the game and brings up the final Top 10 Leaderboard. 
 
 ------------------------------------------------------------------------
@@ -136,7 +136,7 @@ While Debug Mode is ON, the following tools are unlocked:
 
 * Esc (Escape)
   - (Keyboard) Instantly forces the Leaderboard to appear without needing 
-    to type the !end command.
+    to type the !dvdend command.
 
 ------------------------------------------------------------------------
 5. DVDCLASH MODE (TEAM BATTLE)
